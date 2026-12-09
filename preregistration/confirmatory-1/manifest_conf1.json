@@ -1,0 +1,86 @@
+﻿[
+    {
+        "family":  "q25",
+        "role":  "q8",
+        "file":  "qwen2.5-0.5b-instruct-q8_0.gguf",
+        "bytes":  675710816,
+        "sha256":  "ca59ca7f13d0e15a8cfa77bd17e65d24f6844b554a7b6c12e07a5f89ff76844e"
+    },
+    {
+        "family":  "q25",
+        "role":  "q6",
+        "file":  "qwen2.5-0.5b-instruct-q6_k.gguf",
+        "bytes":  650379104,
+        "sha256":  "944faed860803bc65d3eb087b0c1b099afab8da69e01394d13c2b84061994c91"
+    },
+    {
+        "family":  "q25",
+        "role":  "q4m",
+        "file":  "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "bytes":  491400032,
+        "sha256":  "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+    },
+    {
+        "family":  "q25",
+        "role":  "q4s",
+        "file":  "qwen2.5-0.5b-instruct-q4_k_s.gguf",
+        "bytes":  479063904,
+        "sha256":  "a233451be62d1c876bbf2370e97e48518ee22a4ca5a91ea75f511e7584a274c8"
+    },
+    {
+        "family":  "g4",
+        "role":  "q8",
+        "file":  "gemma-4-E4B-it-Q8_0.gguf",
+        "bytes":  8031242688,
+        "sha256":  "34be82b17b4942d389b9b527170c4b058027abdd32531fda063d3d97dd8ce80a"
+    },
+    {
+        "family":  "g4",
+        "role":  "q6",
+        "file":  "gemma-4-E4B-it-Q6_K.gguf",
+        "bytes":  6217263552,
+        "sha256":  "9a423f78c6d662e8fff9becea6caaf137afe7268c7062e00bce31b05dd88214c"
+    },
+    {
+        "family":  "g4",
+        "role":  "q4m",
+        "file":  "gemma-4-E4B-it-Q4_K_M.gguf",
+        "bytes":  5335292352,
+        "sha256":  "bc611047bb9d093cb2848d5df55a21578cbe5c5fdff0fb7d2c89bfce48087948"
+    },
+    {
+        "family":  "g4",
+        "role":  "q4s",
+        "file":  "gemma-4-E4B-it-Q4_K_S.gguf",
+        "bytes":  5202971072,
+        "sha256":  "340547961d7822c97d4560486cccee2da60c9e8b34355dbc9bd8657b8df34d26"
+    },
+    {
+        "family":  "l31",
+        "role":  "q8",
+        "file":  "Meta-Llama-3.1-8B-Instruct-Q8_0.gguf",
+        "bytes":  8540775840,
+        "sha256":  "9da71c45c90a821809821244d4971e5e5dfad7eb091f0b8ff0546392393b6283"
+    },
+    {
+        "family":  "l31",
+        "role":  "q6",
+        "file":  "Meta-Llama-3.1-8B-Instruct-Q6_K.gguf",
+        "bytes":  6596011424,
+        "sha256":  "33981adf6bae52c503fb5c24f72539010632f7ed290a56c1315a8cd50adca587"
+    },
+    {
+        "family":  "l31",
+        "role":  "q4m",
+        "file":  "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+        "bytes":  4920739232,
+        "sha256":  "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c"
+    },
+    {
+        "family":  "l31",
+        "role":  "q4s",
+        "file":  "Meta-Llama-3.1-8B-Instruct-Q4_K_S.gguf",
+        "bytes":  4692673952,
+        "sha256":  "7b04439ae150b98bb52c219bcbbd6838d0e8d796d5295560d7d9c1f3fa836578"
+    }
+]
