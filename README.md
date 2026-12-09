@@ -22,6 +22,9 @@ The commit's timestamp is the freeze date. It contains:
 - `manifest_conf1.json`: SHA-256 of the twelve GGUF files;
 - `SHA256SUMS`: hashes of all of the above.
 
+`ADDENDUM.md` and `confirm_conf1.py` were added on 9 Dec, during the runs and before any score
+was read: the frozen analysis scripts did not apply the amendment's split as written (see the addendum).
+
 Results under this plan, including hypotheses that are not supported, go into the report.
 
 ## Licence
